@@ -3,10 +3,16 @@
 A beautiful, interactive edge detection app built with Streamlit + OpenCV.
 
 ## Setup
-
+Clone the git repo by:
+git clone https://github.com/GunjanTembhare/Image-Segmentation-using-edge-detection_BT23F05F065_Gunjan-Tembhare.git
+and follow the steps below
 ```bash
-pip install -r requirements.txt
-streamlit run app.py
+pip install -r requirements.txt or
+python -m pip install -r requirements.txt
+
+streamlit run app.py or
+python -m streamlit run app.py
+
 ```
 
 ## Features
